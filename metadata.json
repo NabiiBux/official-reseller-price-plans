@@ -1,0 +1,6 @@
+{
+  "name": "CloudPlan Catalog",
+  "description": "Customer-ready Microsoft 365 and cloud licensing catalog with instant search, billing comparisons, and shareable plan requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
